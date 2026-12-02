@@ -147,8 +147,6 @@ Të 4 algoritmet nisën nga i njëjti rover (nota 4.618) me të njëjtin buxhet:
 
 Çdo raund ruan roverin më të mirë në `checkpoints/`, kështu nuk humbet asgjë nëse Kaggle ndalet.
 
-**Zgjidhja jonë më e mirë deri tani: 2.5059** (`checkpoints/cmaes_final_best.npy`).
-Vendi i 10-të në leaderboard e ESA-s ka 2.685, pra zgjidhja jonë do të ishte në top 10. Rekordi është 1.856.
 
 ## Algoritmet dhe pse këto
 Funksioni i vlerësimit është "kuti e zezë": simulim pa formulë dhe pa derivat.

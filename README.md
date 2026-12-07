@@ -100,7 +100,7 @@ VesaBraina-MorphingRovers/
 │   ├── gjate_best.npy              # Roveri final: 2.2326
 │   └── gjate_historia.npy          # Nota gjatë 22 orëve të optimizimit
 ├── images/                         # Grafikët e rezultateve
-├── requirements.txt                # Libraritë: numpy, torch, matplotlib, cma
+├── requirements.txt                # Libraritë: numpy, torch, torchvision, imageio, matplotlib, cma
 └── README.md
 ```
 Notebook-et 01-07 janë eksplorimi hap pas hapi; nga 08 e tutje përdoret kodi final nga `src/`.
